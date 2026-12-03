@@ -1,0 +1,5 @@
+.DS_Store
+.openai/
+preview*.jpg
+outputs/
+*.tar.gz
